@@ -138,6 +138,24 @@ A voice-first cybersecurity awareness assistant focused on making digital safety
 
 ---
 
+### <img src="https://img.shields.io/badge/07-CTF--PRACTICE-241044?style=flat-square"/> CTF-PRACTICE
+
+**Python Cryptography Collection — 17 Scripts**
+
+A collection of 17 Python scripts built to explore classical cryptography, encoding, decoding, and common CTF challenges.
+
+- Caesar Cipher — encryption, decryption and brute force.
+- ROT13 and frequency analysis.
+- Vigenère Cipher — encryption, decryption and brute force.
+- Base64 detection and multi-round decoding.
+- Single-character and multi-character XOR.
+- Hexadecimal XOR decoding.
+- Practical cryptography experimentation for CTF challenges.
+
+`Python` `Cryptography` `CTF` `Cybersecurity`
+
+---
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:02010A,100:17103D&height=3&section=header" width="100%"/>
