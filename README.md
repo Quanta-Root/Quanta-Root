@@ -248,6 +248,11 @@ TRANSMISSION ENDED.
 THE EXPLORATION CONTINUES...
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:17103D,40:312E81,75:100B2E,100:02010A&height=160&section=footer" width="100%"/>
-
+<p align="center">
+  <img
+    src="https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005674/solar_system.Still004_preview.jpg"
+    width="100%"
+    alt="Solar System panorama by NASA"
+  />
+</p>
 </div>
