@@ -2,7 +2,7 @@
   QUANTA-ROOT | Beyond the Known Universe
   GitHub Profile README
 -->
-
+<div align="center">
 
 <p align="center">
   <img
