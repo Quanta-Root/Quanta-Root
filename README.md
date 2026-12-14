@@ -196,13 +196,13 @@ A dark fantasy-inspired portfolio with custom animations and an interactive visu
 ├──────────────────────────────────────────┤
 │                                          │
 │  [01] APPLIED CRYPTOGRAPHY               │
-│       Encryption • Key Management       │
+│       Encryption • Key Management        │
 │                                          │
 │  [02] OFFENSIVE SECURITY                 │
 │       Web Exploitation • CTFs            │
 │                                          │
 │  [03] DIGITAL FORENSICS                  │
-│       Investigation • Evidence Analysis │
+│       Investigation • Evidence Analysis  │
 │                                          │
 │  [04] SECURE SYSTEMS                     │
 │       Zero Trust • Distributed Storage   │
