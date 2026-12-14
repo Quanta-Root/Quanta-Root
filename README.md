@@ -6,9 +6,9 @@
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=rect&color=0:02010A,30:100B2E,65:241044,100:02010A&height=180&section=header&text=QUANTA-ROOT&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45"
+    src="https://capsule-render.vercel.app/api?type=venom&color=0:02010A,25:101B3D,50:312E81,75:5B3A8E,100:02010A&height=220&section=header&text=QUANTA-ROOT&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45&stroke=8B7CFF&strokeWidth=1"
     width="100%"
-    alt="Quanta Root cosmic header"
+    alt="Quanta Root — Journey Through the Solar System"
   />
 </p>
 # AISHWARY RANJAN
