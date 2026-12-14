@@ -154,8 +154,6 @@ A collection of 17 Python scripts built to explore classical cryptography, encod
 
 `Python` `Cryptography` `CTF` `Cybersecurity`
 
----
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:02010A,100:17103D&height=3&section=header" width="100%"/>
