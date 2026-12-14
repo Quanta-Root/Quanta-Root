@@ -116,8 +116,6 @@ An AI-powered emergency response application designed to help users understand i
 
 An early working implementation exploring selected concepts behind PHANTOM.
 
-- XChaCha20-Poly1305 encryption.
-- Argon2id key derivation.
 - Browser-side encryption.
 - Secure file upload and retrieval.
 - File integrity verification.
