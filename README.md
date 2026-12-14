@@ -5,7 +5,8 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02010A,25:100B2E,60:312E81,100:02010A&height=250&section=header&text=QUANTA-ROOT&fontSize=65&fontColor=E9D5FF&fontAlignY=38&desc=BEYOND%20THE%20KNOWN%20UNIVERSE&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:02010A,50:100B2E,100:030712&height=260&section=header&text=QUANTA-ROOT&fontSize=58&fontColor=E9D5FF&fontAlignY=42&desc=EXPLORING%20THE%20UNKNOWN.%20ENGINEERING%20THE%20SECURE.&descAlignY=62&descSize=13" width="100%"/>
 
 # AISHWARY RANJAN
 
