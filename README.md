@@ -3,11 +3,14 @@
   GitHub Profile README
 -->
 
-<div align="center">
 
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:02010A,50:100B2E,100:030712&height=260&section=header&text=QUANTA-ROOT&fontSize=58&fontColor=E9D5FF&fontAlignY=42&desc=EXPLORING%20THE%20UNKNOWN.%20ENGINEERING%20THE%20SECURE.&descAlignY=62&descSize=13" width="100%"/>
-
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&color=0:02010A,30:100B2E,65:241044,100:02010A&height=180&section=header&text=QUANTA-ROOT&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45"
+    width="100%"
+    alt="Quanta Root cosmic header"
+  />
+</p>
 # AISHWARY RANJAN
 
 ### `CYBERSECURITY • SPACE • TECHNOLOGY • RESEARCH`
