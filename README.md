@@ -138,25 +138,6 @@ A voice-first cybersecurity awareness assistant focused on making digital safety
 
 ---
 
-### <img src="https://img.shields.io/badge/05-ZTFVP-241044?style=flat-square"/> ZTFVP
-
-**Zero-Trust Form Validation Protocol**
-
-A research-oriented exploration of zero-trust principles in form input validation.
-
-- Treating incoming data as untrusted.
-- Secure input validation boundaries.
-- Reducing risks associated with malicious input.
-- Security-focused validation design.
-
----
-
-### <img src="https://img.shields.io/badge/06-SHADOW--MONARCH-241044?style=flat-square"/> SHADOW MONARCH
-
-**Interactive Cybersecurity Portfolio**
-
-A dark fantasy-inspired portfolio with custom animations and an interactive visual identity.
-
 `React` `TypeScript` `Vite` `Tailwind CSS` `Framer Motion`
 
 ---
