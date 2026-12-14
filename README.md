@@ -138,10 +138,6 @@ A voice-first cybersecurity awareness assistant focused on making digital safety
 
 ---
 
-`React` `TypeScript` `Vite` `Tailwind CSS` `Framer Motion`
-
----
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:02010A,100:17103D&height=3&section=header" width="100%"/>
