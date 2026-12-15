@@ -214,11 +214,17 @@ A collection of 17 Python scripts built to explore classical cryptography, encod
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Quanta-Root&show_icons=true&theme=tokyonight&hide_border=true&bg_color=08051A&title_color=C4B5FD&icon_color=8B5CF6&text_color=E5E7EB"/>
+### CONTRIBUTION ACTIVITY
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Quanta-Root&layout=compact&theme=tokyonight&hide_border=true&bg_color=08051A&title_color=C4B5FD&text_color=E5E7EB"/>
+[![GitHub Contributions](https://ghchart.rshah.org/8B5CF6/Quanta-Root)](https://github.com/Quanta-Root)
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Quanta-Root&theme=tokyonight&hide_border=true&background=08051A&ring=A78BFA&fire=8B5CF6&currStreakLabel=C4B5FD"/>
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Quanta-Root&show_icons=true&theme=tokyonight&hide_border=true&bg_color=08051A&title_color=C4B5FD&icon_color=8B5CF6&text_color=E5E7EB)](https://github.com/Quanta-Root)
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Quanta-Root&layout=compact&theme=tokyonight&hide_border=true&bg_color=08051A&title_color=C4B5FD&text_color=E5E7EB)](https://github.com/Quanta-Root)
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Quanta-Root&theme=tokyonight&hide_border=true&background=08051A&ring=A78BFA&fire=8B5CF6&currStreakLabel=C4B5FD)](https://github.com/Quanta-Root)
+
+[View complete contribution history](https://github.com/Quanta-Root?tab=overview&from=2026-01-01&to=2026-12-31)
 
 </div>
 
