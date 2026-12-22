@@ -159,6 +159,42 @@ A collection of 17 Python scripts built to explore classical cryptography, encod
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:02010A,100:17103D&height=3&section=header" width="100%"/>
 
+---
+
+## 🚀 05 — FEATURED PROJECT: NOVA
+
+<div align="center">
+
+### 🌙 NOVA
+**Networked Orchestration for Verified Autonomous Development**
+
+*An autonomous multi-agent development system designed to work while you sleep.*
+
+[![GitHub](https://img.shields.io/badge/GITHUB-SOURCE%20CODE-17132D?style=for-the-badge&logo=github)](https://github.com/Quanta-Root/NOVA)
+
+</div>
+
+NOVA explores autonomous software development through coordinated AI agents, structured workflows, and isolated execution environments.
+
+**CORE CAPABILITIES**
+
+- 🤖 **Multi-Agent Orchestration** — Coordinating specialized agents across development workflows.
+- 💻 **Autonomous Development** — Task execution, code generation, and implementation.
+- 🔍 **Security & Bug Review** — Dedicated review and bug-hunting stages.
+- 🛠️ **Automated Fixing** — Iterative improvement based on identified issues.
+- 🐳 **Isolated Execution** — Docker-based worker environments and controlled execution.
+- 🌐 **Model Gateway Integration** — Connecting AI models through a unified gateway.
+
+**TECHNOLOGY STACK**
+
+`TypeScript` · `Node.js` · `Omega Framework` · `Docker` · `AI Agents` · `Git`
+
+**VISION**
+
+Building a reliable autonomous engineering pipeline where multiple specialized agents collaborate to turn development tasks into tested, reviewed, and verified deliverables.
+
+
+
 ## ✨ 03 — THE TECH CONSTELLATION
 
 *Tools are instruments. Knowledge is the real technology.*
