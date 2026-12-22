@@ -168,30 +168,30 @@ A collection of 17 Python scripts built to explore classical cryptography, encod
 ### 🌙 NOVA
 **Networked Orchestration for Verified Autonomous Development**
 
-*An autonomous multi-agent development system designed to work while you sleep.*
+*An autonomous multi-agent engineering system built to work while we sleep.*
 
-[![GitHub](https://img.shields.io/badge/GITHUB-SOURCE%20CODE-17132D?style=for-the-badge&logo=github)](https://github.com/Quanta-Root/NOVA)
+[![GitHub](https://img.shields.io/badge/GITHUB-EXPLORE%20NOVA-17132D?style=for-the-badge&logo=github)](https://github.com/Quanta-Root/NOVA)
 
 </div>
 
-NOVA explores autonomous software development through coordinated AI agents, structured workflows, and isolated execution environments.
+NOVA is an AI-powered multi-agent development system that coordinates specialized agents to automate software engineering workflows, from task execution to code review and verification.
 
 **CORE CAPABILITIES**
 
-- 🤖 **Multi-Agent Orchestration** — Coordinating specialized agents across development workflows.
-- 💻 **Autonomous Development** — Task execution, code generation, and implementation.
-- 🔍 **Security & Bug Review** — Dedicated review and bug-hunting stages.
-- 🛠️ **Automated Fixing** — Iterative improvement based on identified issues.
-- 🐳 **Isolated Execution** — Docker-based worker environments and controlled execution.
-- 🌐 **Model Gateway Integration** — Connecting AI models through a unified gateway.
+- 🤖 **Multi-Agent Orchestration** — Coordinated AI agents with specialized responsibilities.
+- 💻 **Autonomous Development** — Structured task execution and code implementation.
+- 🔍 **Bug Hunting & Security Review** — Independent review and issue identification.
+- 🛠️ **Automated Fixing** — Iterative correction and improvement workflows.
+- 🐳 **Sandboxed Execution** — Isolated Docker-based worker environments.
+- 🌐 **Model Gateway** — Unified integration with AI model providers.
 
-**TECHNOLOGY STACK**
+**TECH STACK**
 
-`TypeScript` · `Node.js` · `Omega Framework` · `Docker` · `AI Agents` · `Git`
+`TypeScript` · `Node.js` · `Omega` · `Docker` · `AI Agents`
 
-**VISION**
+**MISSION**
 
-Building a reliable autonomous engineering pipeline where multiple specialized agents collaborate to turn development tasks into tested, reviewed, and verified deliverables.
+*Exploring the future of autonomous software engineering through collaboration, verification, and controlled execution.*
 
 
 
