@@ -1,6 +1,6 @@
 <!--
-  QUANTA-ROOT | Beyond the Known Universe
-  GitHub Profile README
+ QUANTA-ROOT | Beyond the Known Universe
+ GitHub Profile README
 -->
 <div align="center">
 
@@ -11,6 +11,7 @@
     alt="Quanta Root — Journey Through the Solar System"
   />
 </p>
+
 # AISHWARY RANJAN
 
 ### `CYBERSECURITY • SPACE • TECHNOLOGY • RESEARCH`
@@ -62,6 +63,8 @@ astronaut:
   status: Exploring and building
 ```
 
+---
+
 ## 🪐 02 — MISSIONS & PROJECTS
 
 <div align="center">
@@ -83,6 +86,7 @@ A security-first distributed storage architecture built around one fundamental p
 PHANTOM explores a different approach to data protection: a system that not only protects information but also observes suspicious access patterns and responds to potential threats.
 
 **Mission objectives:**
+
 - Client-side encryption and key isolation.
 - Distributed storage and file fragmentation.
 - Honeyfiles for detecting suspicious behaviour.
@@ -139,7 +143,45 @@ A voice-first cybersecurity awareness assistant focused on making digital safety
 
 ---
 
-### <img src="https://img.shields.io/badge/07-CTF--PRACTICE-241044?style=flat-square"/> CTF-PRACTICE
+### <img src="https://img.shields.io/badge/05-NOVA-241044?style=flat-square"/> NOVA
+
+**Networked Orchestration for Verified Autonomous Development**
+
+<kbd>AI AGENT SYSTEM</kbd> <kbd>NIGHT SHIFT PROJECT</kbd>
+
+<div align="center">
+
+*An autonomous multi-agent engineering system built to work while we sleep.*
+
+[![GitHub](https://img.shields.io/badge/GITHUB-EXPLORE%20NOVA-17132D?style=for-the-badge&logo=github)](https://github.com/Quanta-Root/NOVA)
+
+</div>
+
+NOVA explores autonomous software engineering through coordinated AI agents, structured workflows, and isolated execution environments.
+
+The system is designed to orchestrate specialized agents across the development lifecycle, from implementation to independent review and verification.
+
+**CORE CAPABILITIES**
+
+- 🤖 **Multi-Agent Orchestration** — Coordinating specialized agents with distinct responsibilities.
+- 💻 **Autonomous Development** — Structured task execution and code implementation.
+- 🔍 **Bug Hunting & Security Review** — Independent code review and issue identification.
+- 🛠️ **Automated Fixing** — Iterative correction and improvement workflows.
+- 🐳 **Sandboxed Execution** — Docker-based worker environments with security restrictions.
+- 🔐 **Security-First Architecture** — Non-root execution, network restrictions, read-only filesystems and restricted capabilities.
+- 🌐 **Model Gateway** — Unified integration with AI model providers.
+
+**TECH STACK**
+
+`TypeScript` · `Node.js` · `Omega` · `Docker` · `AI Agents`
+
+**MISSION**
+
+*Exploring the future of autonomous software engineering through collaboration, verification, and controlled execution.*
+
+---
+
+### <img src="https://img.shields.io/badge/06-CTF--PRACTICE-241044?style=flat-square"/> CTF-PRACTICE
 
 **Python Cryptography Collection — 17 Scripts**
 
@@ -159,47 +201,13 @@ A collection of 17 Python scripts built to explore classical cryptography, encod
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:02010A,100:17103D&height=3&section=header" width="100%"/>
 
----
-
-## 🚀 05 — FEATURED PROJECT: NOVA
-
-<div align="center">
-
-### 🌙 NOVA
-**Networked Orchestration for Verified Autonomous Development**
-
-*An autonomous multi-agent engineering system built to work while we sleep.*
-
-[![GitHub](https://img.shields.io/badge/GITHUB-EXPLORE%20NOVA-17132D?style=for-the-badge&logo=github)](https://github.com/Quanta-Root/NOVA)
-
 </div>
 
-NOVA is an AI-powered multi-agent development system that coordinates specialized agents to automate software engineering workflows, from task execution to code review and verification.
-
-**CORE CAPABILITIES**
-
-- 🤖 **Multi-Agent Orchestration** — Coordinated AI agents with specialized responsibilities.
-- 💻 **Autonomous Development** — Structured task execution and code implementation.
-- 🔍 **Bug Hunting & Security Review** — Independent review and issue identification.
-- 🛠️ **Automated Fixing** — Iterative correction and improvement workflows.
-- 🐳 **Sandboxed Execution** — Isolated Docker-based worker environments.
-- 🌐 **Model Gateway** — Unified integration with AI model providers.
-
-**TECH STACK**
-
-`TypeScript` · `Node.js` · `Omega` · `Docker` · `AI Agents`
-
-**MISSION**
-
-*Exploring the future of autonomous software engineering through collaboration, verification, and controlled execution.*
-
-
+---
 
 ## ✨ 03 — THE TECH CONSTELLATION
 
 *Tools are instruments. Knowledge is the real technology.*
-
-</div>
 
 **Programming Languages**
 
@@ -211,91 +219,4 @@ NOVA is an AI-powered multi-agent development system that coordinates specialize
 
 **Tools & Environment**
 
-<img src="https://skillicons.dev/icons?i=linux,git,github,bash,vscode&theme=dark" />
-
-**Security domains**
-
-`Applied Cryptography` · `Digital Forensics` · `Web Exploitation` · `Authentication` · `Access Control` · `Reverse Engineering` · `Linux Security`
-
----
-
-## 🚀 04 — CURRENT EXPEDITIONS
-
-```text
-╭──────────────────────────────────────────╮
-│           EXPLORATION LOG                │
-├──────────────────────────────────────────┤
-│                                          │
-│  [01] APPLIED CRYPTOGRAPHY               │
-│       Encryption • Key Management        │
-│                                          │
-│  [02] OFFENSIVE SECURITY                 │
-│       Web Exploitation • CTFs            │
-│                                          │
-│  [03] DIGITAL FORENSICS                  │
-│       Investigation • Evidence Analysis  │
-│                                          │
-│  [04] SECURE SYSTEMS                     │
-│       Zero Trust • Distributed Storage   │
-│                                          │
-│  [05] COMPUTER SCIENCE                   │
-│       C/C++ • Python • DSA • OS          │
-│                                          │
-╰──────────────────────────────────────────╯
-```
-
----
-
-## 🌠 05 — GITHUB OBSERVATORY
-
-<div align="center">
-
-### CONTRIBUTION ACTIVITY
-
-[![GitHub Contributions](https://ghchart.rshah.org/8B5CF6/Quanta-Root)](https://github.com/Quanta-Root)
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Quanta-Root&show_icons=true&theme=tokyonight&hide_border=true&bg_color=08051A&title_color=C4B5FD&icon_color=8B5CF6&text_color=E5E7EB)](https://github.com/Quanta-Root)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Quanta-Root&layout=compact&theme=tokyonight&hide_border=true&bg_color=08051A&title_color=C4B5FD&text_color=E5E7EB)](https://github.com/Quanta-Root)
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Quanta-Root&theme=tokyonight&hide_border=true&background=08051A&ring=A78BFA&fire=8B5CF6&currStreakLabel=C4B5FD)](https://github.com/Quanta-Root)
-
-[View complete contribution history](https://github.com/Quanta-Root?tab=overview&from=2026-01-01&to=2026-12-31)
-
-</div>
-
----
-
-## 🌙 06 — BEYOND THE HORIZON
-
-<div align="center">
-
-*The universe is vast. There is always something new to learn, build, and discover.*
-
-### ESTABLISH CONNECTION
-
-[![GitHub](https://img.shields.io/badge/GITHUB-EXPLORE%20MY%20WORK-17132D?style=for-the-badge&logo=github)](https://github.com/Quanta-Root)
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-17132D?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aishwary-ranjan-08a54526b/)
-
-<br/>
-
-### `PER ASPERA AD ASTRA`
-
-*Through hardships to the stars.*
-
-<br/>
-
-```text
-TRANSMISSION ENDED.
-THE EXPLORATION CONTINUES...
-```
-
-<p align="center">
-  <img
-    src="https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005674/solar_system.Still004_preview.jpg"
-    width="100%"
-    alt="Solar System panorama by NASA"
-  />
-</p>
-</div>
+<img
