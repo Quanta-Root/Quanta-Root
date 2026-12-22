@@ -219,4 +219,91 @@ A collection of 17 Python scripts built to explore classical cryptography, encod
 
 **Tools & Environment**
 
-<img
+<img src="https://skillicons.dev/icons?i=linux,git,github,bash,vscode&theme=dark" />
+
+**Security domains**
+
+`Applied Cryptography` · `Digital Forensics` · `Web Exploitation` · `Authentication` · `Access Control` · `Reverse Engineering` · `Linux Security`
+
+---
+
+## 🚀 04 — CURRENT EXPEDITIONS
+
+```text
+╭──────────────────────────────────────────╮
+│           EXPLORATION LOG                │
+├──────────────────────────────────────────┤
+│                                          │
+│  [01] APPLIED CRYPTOGRAPHY               │
+│       Encryption • Key Management        │
+│                                          │
+│  [02] OFFENSIVE SECURITY                 │
+│       Web Exploitation • CTFs            │
+│                                          │
+│  [03] DIGITAL FORENSICS                  │
+│       Investigation • Evidence Analysis  │
+│                                          │
+│  [04] SECURE SYSTEMS                     │
+│       Zero Trust • Distributed Storage   │
+│                                          │
+│  [05] COMPUTER SCIENCE                   │
+│       C/C++ • Python • DSA • OS          │
+│                                          │
+╰──────────────────────────────────────────╯
+```
+
+---
+
+## 🌠 05 — GITHUB OBSERVATORY
+
+<div align="center">
+
+### CONTRIBUTION ACTIVITY
+
+[![GitHub Contributions](https://ghchart.rshah.org/8B5CF6/Quanta-Root)](https://github.com/Quanta-Root)
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Quanta-Root&show_icons=true&theme=tokyonight&hide_border=true&bg_color=08051A&title_color=C4B5FD&icon_color=8B5CF6&text_color=E5E7EB)](https://github.com/Quanta-Root)
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Quanta-Root&layout=compact&theme=tokyonight&hide_border=true&bg_color=08051A&title_color=C4B5FD&text_color=E5E7EB)](https://github.com/Quanta-Root)
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Quanta-Root&theme=tokyonight&hide_border=true&background=08051A&ring=A78BFA&fire=8B5CF6&currStreakLabel=C4B5FD)](https://github.com/Quanta-Root)
+
+[View complete contribution history](https://github.com/Quanta-Root?tab=overview&from=2026-01-01&to=2026-12-31)
+
+</div>
+
+---
+
+## 🌙 06 — BEYOND THE HORIZON
+
+<div align="center">
+
+*The universe is vast. There is always something new to learn, build, and discover.*
+
+### ESTABLISH CONNECTION
+
+[![GitHub](https://img.shields.io/badge/GITHUB-EXPLORE%20MY%20WORK-17132D?style=for-the-badge&logo=github)](https://github.com/Quanta-Root)
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-17132D?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aishwary-ranjan-08a54526b/)
+
+<br/>
+
+### `PER ASPERA AD ASTRA`
+
+*Through hardships to the stars.*
+
+<br/>
+
+```text
+TRANSMISSION ENDED.
+THE EXPLORATION CONTINUES...
+```
+
+<p align="center">
+  <img
+    src="https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005674/solar_system.Still004_preview.jpg"
+    width="100%"
+    alt="Solar System panorama by NASA"
+  />
+</p>
+</div>
